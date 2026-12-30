@@ -1,0 +1,36 @@
+{
+  "name": "AI Villa House · 毛茸茸别墅",
+  "short_name": "毛茸茸别墅",
+  "description": "一整栋会动的 3D 别墅：五位住户、昼夜日食、六场景五风格，离线可玩。A living 3D villa that works offline.",
+  "lang": "zh-CN",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#22333a",
+  "theme_color": "#22333a",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "start_url": "./index.html",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
